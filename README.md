@@ -1,24 +1,78 @@
+<p><sub>JS STUDIO · DESARROLLO WEB</sub></p>
+
 # Joaquín Servio
 
-### Desarrollo web para negocios · JS Studio
+### Webs para negocios. Código con un objetivo.
 
-Creo sitios web para negocios y profesionales: diseño, desarrollo, publicación y configuración del dominio. Me enfoco en una presentación clara, una buena experiencia en celular y formas simples de recibir consultas.
+Desarrollo sitios para negocios y profesionales: desde la presentación de una marca hasta una landing de campaña o un catálogo conectado a datos.
 
-Soy estudiante de Ingeniería en Informática y trabajo con HTML, CSS, JavaScript y React.
+Estudiante de Ingeniería en Informática. Trabajo con **HTML, CSS, JavaScript y React**.
 
-**[Ver mi portfolio →](https://joaquinservio.com)** · **[Instagram de JS Studio](https://www.instagram.com/jsstudio.web/)**
+**[Ver portfolio ↗](https://joaquinservio.com)** &nbsp; / &nbsp; **[Contacto](https://joaquinservio.com/#contacto)** &nbsp; / &nbsp; [Instagram](https://www.instagram.com/jsstudio.web/)
 
-## Casos de estudio destacados
+---
 
-Tres proyectos para conocer mi forma de traducir una necesidad en una solución web: una landing para publicidad, una presentación institucional y un prototipo de integración de datos.
+## Trabajo seleccionado
 
-| Proyecto | Contexto y aporte | Revisar |
+### 01 · High Security Films
+
+<p><sub>LANDING DE CAMPAÑA · DESARROLLO FRONTEND</sub></p>
+
+<a href="https://highsecurityfilms.com.ar">
+  <img src="https://raw.githubusercontent.com/serviojoaquin/serviojoaquin/main/hsf-preview.webp" alt="Captura de High Security Films: portada de la landing con propuesta de servicio y botón de presupuesto" width="900" />
+</a>
+
+Desarrollé la landing de destino de una campaña publicitaria gestionada por una agencia de marketing. El recorrido presenta el servicio, muestra trabajos reales y facilita la consulta por **WhatsApp**.
+
+`HTML` `CSS` `JavaScript` · Interfaz adaptable · Multimedia
+
+**[Leer el caso de estudio](https://github.com/serviojoaquin/serviojoaquin/blob/main/high-security-films.md)** &nbsp; · &nbsp; [Ver código](https://github.com/serviojoaquin/highsecurityfilms) &nbsp; · &nbsp; [Visitar web ↗](https://highsecurityfilms.com.ar)
+
+<br />
+
+### 02 · Bellevue Sports Media
+
+<p><sub>SITIO INSTITUCIONAL · PORTFOLIO COMERCIAL</sub></p>
+
+<a href="https://www.bellevuesportsmedia.com/">
+  <img src="https://raw.githubusercontent.com/serviojoaquin/serviojoaquin/main/bellevue-preview.webp" alt="Captura de Bellevue Sports Media: presentación de la agencia con identidad visual en negro y amarillo" width="900" />
+</a>
+
+Desarrollé la web de presentación de una agencia de comunicación y patrocinios deportivos. Organiza sus servicios y trabajos para **futbolistas, clubes, empresas y marcas**, con páginas por audiencia y un formulario de consulta.
+
+`HTML` `CSS` `JavaScript` · Módulos ES · Inglés / español
+
+**[Leer el caso de estudio](https://github.com/serviojoaquin/serviojoaquin/blob/main/bellevue-sports-media.md)** &nbsp; · &nbsp; [Ver código](https://github.com/bellevuemediaa/ballevuepag) &nbsp; · &nbsp; [Visitar web ↗](https://www.bellevuesportsmedia.com/)
+
+---
+
+## Proyecto técnico
+
+### 03 · Vidriera conectada a Tiendanube
+
+<p><sub>PROTOTIPO DE INTEGRACIÓN · ENDPOINT JSON · PRUEBAS AUTOMATIZADAS</sub></p>
+
+Un catálogo que obtiene productos del HTML público de una tienda y los presenta en una interfaz propia. La compra continúa en la tienda original.
+
+| Datos | Servidor | Interfaz |
 | --- | --- | --- |
-| **High Security Films** | Desarrollé la landing de destino de una campaña gestionada por una agencia de marketing, con WhatsApp como acción principal. | [Caso completo](high-security-films.md) · [Código](https://github.com/serviojoaquin/highsecurityfilms) · [Sitio](https://highsecurityfilms.com.ar) |
-| **Bellevue Sports Media** | Desarrollé la web de presentación de una agencia de comunicación y patrocinios deportivos, con servicios, portfolio y páginas por audiencia. | [Caso completo](bellevue-sports-media.md) · [Código](https://github.com/bellevuemediaa/ballevuepag) · [Sitio](https://www.bellevuesportsmedia.com/) |
-| **Vidriera Tiendanube** | Prototipo con endpoint propio, normalización de datos, caché y estados de carga/error. Incluye siete pruebas automatizadas del endpoint. | [Caso técnico](tiendanube.md) · [Código y ejecución](https://github.com/serviojoaquin/tien-nube) |
+| Normalización de productos, imágenes y URLs | Endpoint JSON y caché de cinco minutos | Estados de carga, catálogo vacío y error |
 
-Los casos explican mi rol, las decisiones técnicas, la evidencia disponible y los límites de cada entrega.
+**7 pruebas automatizadas** cubren normalización, caché, datos incompletos y fallos del origen.
+
+`JavaScript` `Node.js` `HTML` `CSS`
+
+```bash
+node --test products.test.mjs
+```
+
+**[Leer el caso técnico](https://github.com/serviojoaquin/serviojoaquin/blob/main/tiendanube.md)** &nbsp; · &nbsp; [Código e instrucciones](https://github.com/serviojoaquin/tien-nube) &nbsp; · &nbsp; [Ver pruebas](https://github.com/serviojoaquin/tien-nube/blob/main/products.test.mjs)
+
+<sub>Demo técnica basada en extracción de HTML público. No utiliza la API oficial autenticada de Tiendanube ni implementa un checkout propio.</sub>
+
+---
+
+## Más trabajo
 
 <details>
 <summary><strong>Más trabajos: 13 webs con dominio propio</strong></summary>
@@ -43,7 +97,8 @@ Los casos explican mi rol, las decisiones técnicas, la evidencia disponible y l
 
 </details>
 
-## Código y otros proyectos
+<details>
+<summary><strong>Explorar otros repositorios</strong></summary>
 
 | Repositorio | Descripción | Tecnologías |
 | --- | --- | --- |
@@ -54,9 +109,15 @@ Los casos explican mi rol, las decisiones técnicas, la evidencia disponible y l
 | [tien-nube](https://github.com/serviojoaquin/tien-nube) | Prototipo con endpoint, caché y siete pruebas automatizadas. | HTML · CSS · JavaScript · Node.js |
 | [pagina-de-analisis-deportivo](https://github.com/serviojoaquin/pagina-de-analisis-deportivo) | Aplicación de análisis estadístico de fútbol con integración de API-Football. | JavaScript · API · Vercel |
 
-## Cómo trabajo
+</details>
 
-Entiendo el negocio y el objetivo de la web, defino la estructura y el diseño, desarrollo la experiencia y reviso los detalles antes de publicar. También preparo las bases de indexación y configuro medición con Analytics y Search Console cuando corresponde.
+## Forma de trabajo
 
-**¿Tenés un proyecto? [Conocé mi trabajo y contactame desde mi portfolio.](https://joaquinservio.com/#contacto)**
+Entender el objetivo, ordenar la información, desarrollar la experiencia y revisar los detalles antes de publicar. Los casos de estudio explican mi aporte, las decisiones técnicas y los límites de cada entrega.
+
+## Contacto
+
+**[joaquinservio.com ↗](https://joaquinservio.com)** &nbsp; · &nbsp; [Hablemos de un proyecto](https://joaquinservio.com/#contacto) &nbsp; · &nbsp; [JS Studio en Instagram](https://www.instagram.com/jsstudio.web/)
+
+<sub>Joaquín Servio · JS Studio</sub>
 
