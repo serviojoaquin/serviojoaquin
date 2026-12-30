@@ -6,7 +6,7 @@
 
 Desarrollo sitios para negocios y profesionales: desde la presentación de una marca hasta una landing de campaña o un catálogo conectado a datos.
 
-Estudiante de Ingeniería en Informática. Trabajo con **HTML, CSS, JavaScript y React**.
+Estudiante de Ingeniería en Informática. Desarrollo web con **HTML, CSS, JavaScript y React**, y aplicaciones de gestión con **C#, .NET y Angular**.
 
 **[Ver portfolio ↗](https://joaquinservio.com)** &nbsp; / &nbsp; **[Contacto](https://joaquinservio.com/#contacto)** &nbsp; / &nbsp; [Instagram](https://www.instagram.com/jsstudio.web/)
 
@@ -48,27 +48,21 @@ Desarrollé la web de presentación de una agencia de comunicación y patrocinio
 
 ## Proyecto técnico
 
-### 03 · Vidriera conectada a Tiendanube
+### 03 · BomberosSocios
 
-<p><sub>PROTOTIPO DE INTEGRACIÓN · ENDPOINT JSON · PRUEBAS AUTOMATIZADAS</sub></p>
+<p><sub>APLICACIÓN DE GESTIÓN · DESARROLLO CONJUNTO</sub></p>
 
-Un catálogo que obtiene productos del HTML público de una tienda y los presenta en una interfaz propia. La compra continúa en la tienda original.
+Desarrollo conjunto con **Javier Gardella** de una aplicación para administrar socios, categorías, cobradores y cuotas de una asociación de bomberos. Combina una interfaz Angular con una API en ASP.NET Core y persistencia en SQL Server.
 
-| Datos | Servidor | Interfaz |
+| Gestión | Backend | Frontend |
 | --- | --- | --- |
-| Normalización de productos, imágenes y URLs | Endpoint JSON y caché de cinco minutos | Estados de carga, catálogo vacío y error |
+| Socios, cuotas, cobradores y reportes PDF | Casos de uso, permisos y EF Core | Formularios reactivos y tablas de gestión |
 
-**7 pruebas automatizadas** cubren normalización, caché, datos incompletos y fallos del origen.
+`C#` `.NET` `ASP.NET Core` `Angular` `TypeScript` `SQL Server`
 
-`JavaScript` `Node.js` `HTML` `CSS`
+**[Leer el caso técnico](https://github.com/serviojoaquin/serviojoaquin/blob/main/bomberos-socios.md)** &nbsp; · &nbsp; [Ver código](https://github.com/serviojoaquin/BomberosSocios) &nbsp; · &nbsp; [Arquitectura y ejecución](https://github.com/serviojoaquin/BomberosSocios#arquitectura)
 
-```bash
-node --test products.test.mjs
-```
-
-**[Leer el caso técnico](https://github.com/serviojoaquin/serviojoaquin/blob/main/tiendanube.md)** &nbsp; · &nbsp; [Código e instrucciones](https://github.com/serviojoaquin/tien-nube) &nbsp; · &nbsp; [Ver pruebas](https://github.com/serviojoaquin/tien-nube/blob/main/products.test.mjs)
-
-<sub>Demo técnica basada en extracción de HTML público. No utiliza la API oficial autenticada de Tiendanube ni implementa un checkout propio.</sub>
+<sub>Basado en BaseApp y Clean Architecture. El caso distingue la base reutilizada, el dominio de Bomberos y el trabajo colaborativo.</sub>
 
 ---
 
@@ -102,6 +96,7 @@ node --test products.test.mjs
 
 | Repositorio | Descripción | Tecnologías |
 | --- | --- | --- |
+| [BomberosSocios](https://github.com/serviojoaquin/BomberosSocios) | Gestión de socios y cuotas; desarrollo conjunto con Javier Gardella. | C# · .NET · Angular · SQL Server |
 | [highsecurityfilms](https://github.com/serviojoaquin/highsecurityfilms) | Landing de campaña con contacto por WhatsApp. | HTML · CSS · JavaScript |
 | [christian-mareco](https://github.com/serviojoaquin/christian-mareco) | Sitio de mantenimiento de piletas con galería de fotos y videos. | HTML · CSS · JavaScript |
 | [mi-pagina](https://github.com/serviojoaquin/mi-pagina) | Proyecto de portfolio personal y presentación de servicios. | HTML · CSS |
@@ -120,4 +115,5 @@ Entender el objetivo, ordenar la información, desarrollar la experiencia y revi
 **[joaquinservio.com ↗](https://joaquinservio.com)** &nbsp; · &nbsp; [Hablemos de un proyecto](https://joaquinservio.com/#contacto) &nbsp; · &nbsp; [JS Studio en Instagram](https://www.instagram.com/jsstudio.web/)
 
 <sub>Joaquín Servio · JS Studio</sub>
+
 
