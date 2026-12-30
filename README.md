@@ -1,16 +1,44 @@
-## Hi there 👋
+# Joaquín Servio
 
-<!--
-**serviojoaquin/serviojoaquin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Desarrollo web para negocios · JS Studio
 
-Here are some ideas to get you started:
+Creo sitios web para negocios y profesionales: diseño, desarrollo, publicación y configuración del dominio. Me enfoco en una presentación clara, una buena experiencia en celular y formas simples de recibir consultas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Soy estudiante de Ingeniería en Informática y trabajo con HTML, CSS, JavaScript y React.
+
+**[Ver mi portfolio →](https://joaquinservio.com)** · **[Instagram de JS Studio](https://www.instagram.com/jsstudio.web/)**
+
+## Webs de mi portfolio
+
+| Proyecto | Qué desarrollé | Sitio web |
+| --- | --- | --- |
+| Bellevue Sports Media | Presentación de identidad, contenido y propuestas comerciales para el mundo del deporte. | [bellevuesportsmedia.com](https://www.bellevuesportsmedia.com/) |
+| Lic. Silvina De Simone | Sitio profesional con enfoque de atención, modalidades y contacto para turnos. | [licsilvinadesimone.com](https://www.licsilvinadesimone.com/) |
+| High Security Films | Servicios de laminados de seguridad, trabajos realizados y consultas. | [highsecurityfilms.com.ar](https://www.highsecurityfilms.com.ar/) |
+| Almagro Fumigación | Servicios de control de plagas, cobertura y contacto para hogares y empresas. | [almagrofumigacion.com](https://www.almagrofumigacion.com/) |
+| HP Film Lanús | Presentación de servicios para el auto, trabajos del taller y consultas. | [hpfilmlanus.com](https://www.hpfilmlanus.com/) |
+| Sanitarios Zalazar | Productos, marcas y contacto para obras y remodelaciones. | [sanitarioszalazar.com](https://www.sanitarioszalazar.com/) |
+| MG Servicios | Tratamientos de control de plagas y consultas para hogares y empresas. | [mgservicioscontroldeplagas.com](https://www.mgservicioscontroldeplagas.com/) |
+| Control de Plagas Tandil | Servicios, cobertura y planes de mantenimiento para Tandil y la región. | [controldeplagastandil.com](https://www.controldeplagastandil.com/) |
+| Jardinería Total | Servicios de espacios verdes, trabajos con antes y después y contacto. | [jardineria-total.com](https://www.jardineria-total.com/) |
+| KPT Polarizados | Servicios de polarizado y cuidado automotor, galería de trabajos y consultas. | [kptpolarizados.com](https://www.kptpolarizados.com/) |
+| Transportes MGavira | Experiencia interactiva en 3D para presentar servicios de traslado. | [mgaviratransporte.com.ar](https://www.mgaviratransporte.com.ar/) |
+| Polarizados Walter | Servicios de polarizado y cuidado vehicular, trabajos y consultas para turnos. | [polarizadoswalter.com](https://www.polarizadoswalter.com/) |
+| CM Piletas Pinamar | Servicios de Christian Mareco, trabajos reales y consultas para Pinamar y Cariló. | [cmpiletaspinamar.com.ar](https://www.cmpiletaspinamar.com.ar/) |
+
+## Código y otros proyectos
+
+| Repositorio | Descripción | Tecnologías |
+| --- | --- | --- |
+| [highsecurityfilms](https://github.com/serviojoaquin/highsecurityfilms) | Web comercial de High Security Films. | HTML · CSS · JavaScript |
+| [christian-mareco](https://github.com/serviojoaquin/christian-mareco) | Sitio de mantenimiento de piletas con galería de fotos y videos. | HTML · CSS · JavaScript |
+| [mi-pagina](https://github.com/serviojoaquin/mi-pagina) | Proyecto de portfolio personal y presentación de servicios. | HTML · CSS |
+| [CristianB](https://github.com/serviojoaquin/CristianB) | Presentación de un salón de peluquería y galería de trabajos. | HTML · CSS |
+| [tien-nube](https://github.com/serviojoaquin/tien-nube) | Vidriera conectada a Tiendanube con imágenes, precios y enlaces a productos. | HTML · CSS · JavaScript · API |
+| [pagina-de-analisis-deportivo](https://github.com/serviojoaquin/pagina-de-analisis-deportivo) | Aplicación de análisis estadístico de fútbol con integración de API-Football. | JavaScript · API · Vercel |
+
+## Cómo trabajo
+
+Entiendo el negocio y el objetivo de la web, defino la estructura y el diseño, desarrollo la experiencia y reviso los detalles antes de publicar. También preparo las bases de indexación y configuro medición con Analytics y Search Console cuando corresponde.
+
+**¿Tenés un proyecto? [Conocé mi trabajo y contactame desde mi portfolio.](https://joaquinservio.com/#contacto)**
